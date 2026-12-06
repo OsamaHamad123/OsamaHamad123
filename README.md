@@ -3,9 +3,7 @@
 **Flutter Developer** — iOS & Android apps shipped to both stores · backend & automation when needed  
 🎓 B.Sc. Software Engineering, Islamic University of Gaza (2024)
 
-📄 **[Download my CV (PDF)](https://github.com/OsamaHamad123/OsamaHamad123/blob/main/Osama-Hamad-CV.pdf)**
-
-I build production software end to end: Flutter apps shipped to the App Store and Google Play, Laravel and Next.js backends, microservices, and Python automation pipelines. Most of what I ship is Arabic/RTL-first, works offline, and is backed by thousands of automated tests and CI gates.
+I build production software end to end: Flutter apps shipped to the App Store and Google Play, Laravel and Next.js backends, and Python automation pipelines. Most of what I ship is Arabic/RTL-first, works offline, and is backed by thousands of automated tests and CI gates.
 
 ---
 
@@ -13,8 +11,7 @@ I build production software end to end: Flutter apps shipped to the App Store an
 
 - 📱 **Mobile** — Flutter & Dart for Android and iOS · GetX, Bloc, Riverpod · Clean Architecture · offline-first sync · MyFatoorah, Apple Pay, Google Pay · Google Maps, Mapbox · Firebase
 - 🌐 **Backend & web** — Laravel 10/11 (Livewire, Sanctum, RBAC, Redis queues) · Next.js 16 + TypeScript + PostgreSQL/Drizzle · REST APIs · MySQL
-- 🧩 **Microservices** — independent services talking over REST · Celery/Redis workers on isolated queues · Docker
-- 🤖 **AI & automation** — Python (FastAPI, Celery) · Gemini text & vision · OpenCV image processing · Google Sheets/Drive pipelines
+- 🤖 **AI & automation** — Python · Gemini text & vision · OpenCV image processing · Google Sheets/Drive pipelines
 - 🔐 **Security** — certificate pinning, Firebase App Check, step-up MFA, Postgres Row Level Security, end-to-end encryption (Argon2id, XChaCha20-Poly1305, X25519)
 - ✅ **Quality & delivery** — unit, widget, golden, integration and e2e tests · GitHub Actions & Codemagic pipelines · Fastlane releases · Firebase App Distribution
 - 🌍 **Arabic & English** — RTL-first UX and full localization
@@ -65,7 +62,7 @@ A zero-knowledge password manager with a Chrome/Edge extension. It is pre-releas
 
 `Flutter` `Drift` `cryptography` `Supabase` `TypeScript` `Manifest V3` `Playwright`
 
-### 📋 [Benaa — Offline-First Field App](https://github.com/OsamaHamad123/benaa_offline_app) · Flutter + PHP · 2025 – 2026
+### 📋 Benaa — Offline-First Field App · Flutter + PHP · 2025 – 2026 · 🔒 private
 A field app for a relief organisation. Staff register families, log home visits, and manage sponsorships, partner associations and reports without a connection.
 - All field work is captured offline in a local Drift/SQLite store with versioned migrations. Changed records are tracked per row and pushed to the server in paged two-way sync.
 - I built both sides. The PHP/MySQL API has hashed bearer tokens, login lockout, and a transactional delta-sync endpoint with tombstones for deletes.
@@ -73,8 +70,6 @@ A field app for a relief organisation. Staff register families, log home visits,
 - 480+ tests. CI builds Android and iOS and ships to Firebase App Distribution.
 
 `Flutter` `Riverpod` `Drift` `GoRouter` `PHP` `MySQL` `GitHub Actions`
-
-<img src="https://raw.githubusercontent.com/OsamaHamad123/benaa_offline_app/develop/docs/screenshots/overview.png" alt="Benaa: dashboard, insights, beneficiaries list and activity log (fictional sample data)" width="100%">
 
 ### 🏫 [Education Center](https://github.com/OsamaHamad123/education-center) · Next.js · 2026
 A management system for a multi-branch tutoring centre (Arabic, RTL, mobile-first): classes, timetables, attendance, fees, payroll, and teacher and parent portals.
@@ -86,13 +81,19 @@ A management system for a multi-branch tutoring centre (Arabic, RTL, mobile-firs
 
 <img src="https://raw.githubusercontent.com/OsamaHamad123/education-center/main/docs/screenshots/dashboard.png" alt="Education Center: super-admin dashboard with attendance and fees per branch (demo data)" width="100%">
 
-### 🖼️ [Product Image Automation Pipeline](https://github.com/OsamaHamad123/product-image-automation-pipeline) · Python microservices · 2026
-Automates catalogue images for a grocery store. The pipeline reads SKUs from Google Sheets, searches for images, verifies them with Gemini Vision, removes backgrounds, normalises to 800×800, removes duplicates, uploads to Cloudinary and writes the results back to the sheet. A Laravel dashboard lets staff curate the picks.
-- Microservices architecture: the Laravel dashboard calls independent FastAPI services over REST, and Celery workers run on separate queues (crawling, GPU enhancement, embeddings, de-duplication) so each one scales on its own.
-- Live progress streamed to the dashboard with server-sent events.
-- Near-duplicate detection with pHash and a BK-tree, hybrid search with Reciprocal Rank Fusion, and an image proxy that blocks internal-network requests (SSRF).
+### 🖼️ [Product Image Automation Pipeline](https://github.com/OsamaHamad123/product-image-automation-pipeline) · Python + Laravel · 2026
+Finds a verified product photo for every SKU in a grocery catalogue kept in Google Sheets, and publishes it to Cloudinary. A person reviews anything the code cannot prove.
+- Each SKU's brand, size, variant and barcode (GTIN) are parsed; candidates from Serper and Open Food Facts are scored, and conflicts are hard-rejected.
+- Gemini Vision reads the label of the top candidates. Failures fail closed and open a circuit breaker, so a model outage never auto-publishes anything.
+- Staff approve or reject in a Laravel 11 dashboard; rejections (by URL and pHash) change later searches. Sheet writes go through a MariaDB outbox that re-checks the target row.
+- An offline evaluation harness runs in CI with a hard gate: zero wrong auto-publishes.
 
-`Python` `FastAPI` `Celery` `Redis` `Gemini` `OpenCV` `Laravel 11`
+`Python` `Gemini` `OpenCV` `Cloudinary` `MariaDB` `Laravel 11` `pytest`
+
+<img src="https://raw.githubusercontent.com/OsamaHamad123/product-image-automation-pipeline/main/docs/screenshots/overview.png" alt="Pipeline overview: Google Sheet, search and scoring, Gemini label reading, Laravel review, Cloudinary" width="100%">
+
+### 🔗 [Argon Lock share page](https://github.com/OsamaHamad123/argon-lock-send) · JavaScript · 2026
+The public, zero-knowledge page that opens Argon Lock share links: the key stays in the URL fragment and the browser decrypts with WebCrypto (AES-256-GCM). No build step, no third-party code, strict CSP. [Live page](https://osamahamad123.github.io/argon-lock-send/).
 
 ---
 
@@ -117,7 +118,6 @@ Automates catalogue images for a grocery store. The pipeline reads SKUs from Goo
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
