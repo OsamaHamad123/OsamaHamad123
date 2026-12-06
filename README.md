@@ -1,11 +1,11 @@
 # Hi, I'm Osama Hamad 👋
 
-**Software Engineer** — mobile, backend and microservices  
-🎓 B.Sc. Software Engineering, Islamic University of Gaza (2025) · M.Sc. Artificial Intelligence (in progress)
+**Flutter Developer** — iOS & Android apps shipped to both stores · backend & automation when needed  
+🎓 B.Sc. Software Engineering, Islamic University of Gaza (2024)
 
 📄 **[Download my CV (PDF)](https://github.com/OsamaHamad123/OsamaHamad123/blob/main/Osama-Hamad-CV.pdf)**
 
-I build production software end to end: Flutter apps shipped to the App Store and Google Play, Laravel and Next.js backends, microservices, and Python automation pipelines. Most of what I ship is Arabic/RTL-first, works offline, and is backed by thousands of automated tests and CI gates. I'm currently pursuing a Master's degree in Artificial Intelligence.
+I build production software end to end: Flutter apps shipped to the App Store and Google Play, Laravel and Next.js backends, microservices, and Python automation pipelines. Most of what I ship is Arabic/RTL-first, works offline, and is backed by thousands of automated tests and CI gates.
 
 ---
 
@@ -24,20 +24,30 @@ I build production software end to end: Flutter apps shipped to the App Store an
 ## Featured work
 
 ### 🛍️ Boulevard Super App · Flutter · 2024 – present
-A production super app for the UAE, live on the App Store and Google Play.
+A production super app for the UAE, live on the [App Store](https://apps.apple.com/app/id6755862955) and [Google Play](https://play.google.com/store/apps/details?id=net.royex.boulevard).
 - About 13 verticals in one app (grocery, restaurants, retail, beauty, medical, hotel & flight booking, motors, real estate, insurance, laundry and more), with a shared cart, memberships and MyFatoorah payments.
 - 1,500+ Dart files, about 4,900 tests and 70+ custom CI guard scripts (secret leaks, dependency direction, startup budget, untranslated strings). Releases go to both stores through Codemagic and Fastlane.
 - The cart mutation queue survives the app being killed. Security includes certificate pinning and Firebase App Check. JSON is parsed off the main thread, and p95 startup and frame times are tracked against budgets.
 
 `Flutter` `GetX` `Bloc` `Firebase` `MyFatoorah` `Google Maps` `UAE Pass` `Mixpanel` `Codemagic`
 
-### 🏠 Real-Estate Marketplace (UAE) · Flutter · 2026 · 🔒 private
-An Arabic-first property marketplace: map search, listings, off-plan reservations, short stays, a price index, agency subscriptions and an AI assistant.
+### 🏠 Z3 UAE Property · Flutter · 2026
+An Arabic-first property marketplace for the UAE, live on the [App Store](https://apps.apple.com/app/id6839225402) and [Google Play](https://play.google.com/store/apps/details?id=ae.z3.aqar): map search, listings, off-plan reservations, short stays, a price index, agency subscriptions and an AI assistant.
 - Clean Architecture, with the layering rules enforced as architecture tests in CI.
 - About 1,800 tests, including golden, RTL and accessibility tests, behind a 70% coverage gate. The Widgetbook design system has 15 catalogs.
 - MyFatoorah card entry with Apple Pay and Google Pay, Mapbox clustering and Firebase phone auth.
 
 `Flutter` `Bloc` `go_router` `GetIt/Injectable` `freezed` `Dio` `Mapbox` `Widgetbook`
+
+### 🌱 [Daab — Personal Life OS](https://github.com/OsamaHamad123/yawmi) · Flutter + Supabase · 2026
+An Arabic RTL app I use every day: log prayers, habits, sleep and expenses in a few taps, and see only this week's steps of a 12-month plan.
+- Offline-first: every write lands in an encrypted Hive cache first, then a persisted sync queue replays it to Supabase (Postgres + Row Level Security). Today opens from cache with no network.
+- Feature-first Clean Architecture with Cubits, local notifications computed from prayer times, a home-screen widget in 3 sizes, and a demo mode with fictional data.
+- 800+ unit, bloc and widget tests. CI runs analyze, tests in two time zones, a generated-code check and gitleaks.
+
+`Flutter` `Bloc/Cubit` `Supabase` `Hive` `go_router` `get_it` `freezed` `fl_chart` `GitHub Actions`
+
+<img src="https://raw.githubusercontent.com/OsamaHamad123/yawmi/main/docs/screenshots/today.png" alt="Daab: Today screen (demo data)" width="240"> <img src="https://raw.githubusercontent.com/OsamaHamad123/yawmi/main/docs/screenshots/week.png" alt="Daab: Week screen (demo data)" width="240"> <img src="https://raw.githubusercontent.com/OsamaHamad123/yawmi/main/docs/screenshots/money.png" alt="Daab: Money screen (demo data)" width="240">
 
 ### 🤝 Charity Operations Platform (UK) · Laravel · 2025 – 2026 · 🔒 private
 A bilingual AR/EN platform that runs a charity's day-to-day work: beneficiaries and case management, events with QR check-in, a school (attendance, assessments, certificates), volunteers and a public form builder.
@@ -88,8 +98,7 @@ Automates catalogue images for a grocery store. The pipeline reads SKUs from Goo
 
 ## Education
 
-- 🎓 **M.Sc. Artificial Intelligence**, in progress
-- 🎓 **B.Sc. Software Engineering**, Islamic University of Gaza, 2025
+- 🎓 **B.Sc. Software Engineering**, Islamic University of Gaza, 2024
 
 ## Languages
 
