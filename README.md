@@ -21,21 +21,25 @@ I build production software end to end: Flutter apps shipped to the App Store an
 
 ## Featured work
 
-### 🛍️ Boulevard Super App · Flutter · 2024 – present
+### 🛍️ Boulevard Super App · Flutter · 2024 – present · sole Flutter developer
 A production super app for the UAE, live on the [App Store](https://apps.apple.com/app/id6755862955) and [Google Play](https://play.google.com/store/apps/details?id=net.royex.boulevard).
 - About 13 verticals in one app (grocery, restaurants, retail, beauty, medical, hotel & flight booking, motors, real estate, insurance, laundry and more), with a shared cart, memberships and MyFatoorah payments.
-- 1,500+ Dart files, about 4,900 tests and 70+ custom CI guard scripts (secret leaks, dependency direction, startup budget, untranslated strings). Releases go to both stores through Codemagic and Fastlane.
+- 1,500+ Dart files, about 4,900 tests and 70+ custom CI guard scripts (secret leaks, dependency direction, startup budget, untranslated strings). I ship the releases to both stores through Codemagic and Fastlane: 20+ store builds and 11 versions in 2026.
 - The cart mutation queue survives the app being killed. Security includes certificate pinning and Firebase App Check. JSON is parsed off the main thread, and p95 startup and frame times are tracked against budgets.
 
 `Flutter` `GetX` `Bloc` `Firebase` `MyFatoorah` `Google Maps` `UAE Pass` `Mixpanel` `Codemagic` `Fastlane`
 
-### 🏠 Z3 UAE Property · Flutter · 2026
+<img src="assets/boulevard-showcase.png" alt="Boulevard: screens from the public store listing, with App Store and Google Play QR codes" width="100%">
+
+### 🏠 Z3 UAE Property · Flutter · 2026 · sole Flutter developer
 An Arabic-first property marketplace for the UAE, live on the [App Store](https://apps.apple.com/app/id6839225402) and [Google Play](https://play.google.com/store/apps/details?id=ae.z3.aqar): map search, listings, off-plan reservations, short stays, a price index, agency subscriptions and an AI assistant.
 - Clean Architecture, with the layering rules enforced as architecture tests in CI.
 - About 1,800 tests, including golden, RTL and accessibility tests, behind a 70% coverage gate. The Widgetbook design system has 15 catalogs.
 - MyFatoorah card entry with Apple Pay and Google Pay, Mapbox clustering and Firebase phone auth.
 
 `Flutter` `Bloc` `go_router` `GetIt/Injectable` `freezed` `Dio` `Mapbox` `Widgetbook`
+
+<img src="assets/z3-showcase.png" alt="Z3: screens from the public store listing, with App Store and Google Play QR codes" width="100%">
 
 ### 🌱 [Daab — Personal Life OS](https://github.com/OsamaHamad123/yawmi) · Flutter + Supabase · 2026
 An Arabic RTL app I use every day: log prayers, habits, sleep and expenses in a few taps, and see only this week's steps of a 12-month plan.
