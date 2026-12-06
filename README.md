@@ -3,6 +3,8 @@
 **Flutter Developer** — iOS & Android apps shipped to both stores · backend & automation when needed  
 🎓 B.Sc. Software Engineering, Islamic University of Gaza (2024)
 
+📄 **[Download my CV (PDF)](https://github.com/OsamaHamad123/OsamaHamad123/blob/main/Osama-Hamad-CV.pdf)**
+
 I build production software end to end: Flutter apps shipped to the App Store and Google Play, Laravel and Next.js backends, and Python automation pipelines. Most of what I ship is Arabic/RTL-first, works offline, and is backed by thousands of automated tests and CI gates.
 
 ---
