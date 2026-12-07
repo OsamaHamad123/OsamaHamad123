@@ -5,7 +5,7 @@
 > **Hire me:** available for Flutter contracts on Upwork: app fixes, new features, App Store / Google Play releases, MVPs.
 <!-- TODO: Upwork link -->
 
-**Highlights:** 2 live client apps (sole Flutter developer) · ~4,900 tests on the biggest one · Arabic/RTL · offline-first
+**Highlights:** 2 live client apps (sole Flutter developer) · ~4,900 tests on the biggest one · Arabic/RTL · offline-first · [open-source package on pub.dev](https://pub.dev/packages/persisted_sync_queue)
 
 📄 **[Download my CV (PDF)](https://github.com/OsamaHamad123/OsamaHamad123/blob/main/Osama-Hamad-Flutter-Developer-CV.pdf)**
 
@@ -69,6 +69,8 @@ A management system for a multi-branch tutoring centre (Arabic, RTL, mobile-firs
 - **Argon Lock** · Flutter + TypeScript · pre-release · private — a zero-knowledge password manager with a Chrome/Edge extension; I designed the architecture and the security model. Argon2id + XChaCha20-Poly1305 on device, X25519 device linking, end-to-end encrypted Supabase sync with forced RLS, passkeys, TOTP, Android autofill, HIBP breach checks (k-anonymity), duress/decoy vaults. About 950 tests, with shared crypto test vectors and tamper/timing tests. `Drift` `cryptography` `Manifest V3` `Playwright`
 - **Benaa** · Flutter + PHP/MySQL · private — an offline-first field app for a relief organisation, with Drift two-way delta sync (tombstones for deletes); I built the app and the API (hashed bearer tokens, login lockout). PBKDF2 offline sign-in, Arabic name search, PDF/Excel reports. 480+ tests; CI builds Android and iOS and ships to Firebase App Distribution. `Riverpod` `GoRouter`
 - **[Argon Lock share page](https://github.com/OsamaHamad123/argon-lock-send)** · JavaScript — the public page that opens Argon Lock share links: the key stays in the URL fragment and the browser decrypts with WebCrypto (AES-256-GCM). No build step, no third-party code, strict CSP. [Live page](https://osamahamad123.github.io/argon-lock-send/).
+- **[persisted_sync_queue](https://pub.dev/packages/persisted_sync_queue)** · Dart package on pub.dev [![pub package](https://img.shields.io/pub/v/persisted_sync_queue.svg)](https://pub.dev/packages/persisted_sync_queue) — a backend-agnostic, persisted operation queue for offline-first Flutter apps: writes replay in order when the backend is reachable, with retry and backoff, idempotency keys, coalescing and dead letters, stored in Hive CE so nothing is lost when the app is killed offline. 55 tests, 99% coverage. [Source](https://github.com/OsamaHamad123/persisted_sync_queue).
+- **[Flutter store release pipeline](https://github.com/OsamaHamad123/flutter-store-release-pipeline)** · Codemagic + Fastlane — a public template for releasing a Flutter app to the App Store and Google Play: build numbers read from the stores, signing through env groups, release notes and CI checks, with a step-by-step guide.
 - **[Product Image Automation Pipeline](https://github.com/OsamaHamad123/product-image-automation-pipeline)** · Python + Laravel 11 — parses brand, size, variant and GTIN, scores candidates from Serper and Open Food Facts with hard rejects, reads labels with Gemini Vision (fails closed behind a circuit breaker), cuts out with OpenCV and publishes to Cloudinary. Staff review in a Laravel dashboard; rejections (URL + pHash) change later searches; sheet writes go through a re-checking MariaDB outbox. An offline evaluation harness gates CI: zero wrong auto-publishes.
 
 ---
