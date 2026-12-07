@@ -5,6 +5,8 @@
 > **Hire me:** available for Flutter contracts on Upwork: app fixes, new features, App Store / Google Play releases, MVPs.
 <!-- TODO: Upwork link -->
 
+**Highlights:** 2 live client apps (sole Flutter developer) · ~4,900 tests on the biggest one · Arabic/RTL · offline-first
+
 📄 **[Download my CV (PDF)](https://github.com/OsamaHamad123/OsamaHamad123/blob/main/Osama-Hamad-Flutter-Developer-CV.pdf)**
 
 ### What I can do for you
