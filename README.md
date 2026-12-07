@@ -49,6 +49,8 @@ An Arabic RTL app I use every day: log prayers, habits, sleep and expenses in a 
 - Feature-first Clean Architecture with Cubits, local notifications computed from prayer times, a home-screen widget in 3 sizes (native Kotlin views), and a demo mode with fictional data.
 - 1,100+ unit, bloc and widget tests. CI runs analyze, tests in two time zones, a generated-code check and gitleaks.
 
+📲 **[Try it: download the Android demo APK](https://github.com/OsamaHamad123/yawmi/releases/latest/download/daab-demo.apk)** (fictional demo data, no account needed) · [release notes](https://github.com/OsamaHamad123/yawmi/releases/tag/v2.7.2-demo)
+
 `Flutter` `Bloc/Cubit` `Supabase` `Hive` `go_router` `get_it` `freezed` `fl_chart` `Kotlin` `GitHub Actions`
 
 <img src="https://raw.githubusercontent.com/OsamaHamad123/yawmi/main/docs/screenshots/today.png" alt="Daab: Today screen (demo data)" width="240"> <img src="https://raw.githubusercontent.com/OsamaHamad123/yawmi/main/docs/screenshots/week.png" alt="Daab: Week screen (demo data)" width="240"> <img src="https://raw.githubusercontent.com/OsamaHamad123/yawmi/main/docs/screenshots/money.png" alt="Daab: Money screen (demo data)" width="240">
