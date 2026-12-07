@@ -2,8 +2,7 @@
 
 **Flutter Developer** — iOS & Android apps shipped to both stores · backend & automation when needed
 
-> **Hire me:** available for Flutter contracts on Upwork: app fixes, new features, App Store / Google Play releases, MVPs.
-<!-- TODO: Upwork link -->
+> **Hire me:** available for Flutter contracts on [Upwork](https://www.upwork.com/freelancers/~01cde93d6900eefa3b) (ID verified): app fixes, new features, App Store / Google Play releases, MVPs.
 
 **Highlights:** 2 live client apps (sole Flutter developer) · ~4,900 tests on the biggest one · Arabic/RTL · offline-first · [open-source package on pub.dev](https://pub.dev/packages/persisted_sync_queue)
 
@@ -121,4 +120,5 @@ A management system for a multi-branch tutoring centre (Arabic, RTL, mobile-firs
 ## Get in touch
 
 [![Email](https://img.shields.io/badge/Email-osamahamad665%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:osamahamad665@gmail.com)
+[![Upwork](https://img.shields.io/badge/Upwork-Hire_me-14A800?style=flat-square&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01cde93d6900eefa3b)
 [![GitHub](https://img.shields.io/badge/GitHub-OsamaHamad123-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/OsamaHamad123)
