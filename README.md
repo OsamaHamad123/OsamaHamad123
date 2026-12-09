@@ -87,7 +87,7 @@ A management system for a multi-branch tutoring centre (Arabic, RTL, mobile-firs
 
 ## Education & languages
 
-- **B.Sc. Software Engineering**, Islamic University of Gaza, 2024
+- **B.Sc. Mobile Computing and Smart Device Applications**, Islamic University of Gaza, 2026
 - **Arabic**, native · **English**, good
 
 <details>
