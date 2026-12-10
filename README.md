@@ -22,8 +22,9 @@ I build production software end to end: Flutter apps shipped to the App Store an
 
 ## Featured work
 
-### 🛍️ Boulevard Super App · Flutter · 2024 – present · sole Flutter developer
+### 🛍️ Boulevard Super App · Flutter · Mar 2026 – present · sole mobile developer
 A production super app for the UAE, live on the [App Store](https://apps.apple.com/app/id6755862955) and [Google Play](https://play.google.com/store/apps/details?id=net.royex.boulevard).
+- Took over an unstable app, rebuilt its architecture and stabilised it.
 - About 13 verticals in one app (grocery, restaurants, retail, beauty, medical, hotel & flight booking, motors, real estate, insurance, laundry and more), with a shared cart, memberships and MyFatoorah payments.
 - 1,500+ Dart files, about 4,900 tests and 70+ custom CI guard scripts (secret leaks, dependency direction, startup budget, untranslated strings). I ship the releases to both stores through Codemagic and Fastlane: 20+ store builds and 11 versions in 2026.
 - The cart mutation queue survives the app being killed. Security includes certificate pinning and Firebase App Check. JSON is parsed off the main thread, and p95 startup and frame times are tracked against budgets.
