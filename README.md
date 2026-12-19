@@ -4,7 +4,7 @@
 
 > **Hire me:** available for Flutter contracts on [Upwork](https://www.upwork.com/freelancers/~01cde93d6900eefa3b) (ID verified): app fixes, new features, App Store / Google Play releases, MVPs.
 
-**Highlights:** 2 live client apps (sole Flutter developer) · ~4,900 tests on the biggest one · Arabic/RTL · offline-first · [open-source package on pub.dev](https://pub.dev/packages/persisted_sync_queue)
+**Highlights:** 2 live client apps · thousands of automated tests · Arabic/RTL · offline-first · [open-source package on pub.dev](https://pub.dev/packages/persisted_sync_queue)
 
 📄 **[Download my CV (PDF)](https://github.com/OsamaHamad123/OsamaHamad123/blob/main/Osama-Hamad-Flutter-Developer-CV.pdf)**
 
@@ -22,18 +22,18 @@ I build production software end to end: Flutter apps shipped to the App Store an
 
 ## Featured work
 
-### 🛍️ Boulevard Super App · Flutter · Mar 2026 – present · sole mobile developer
+### 🛍️ Boulevard Super App · Flutter · Mar 2026 – present · mobile developer
 A production super app for the UAE, live on the [App Store](https://apps.apple.com/app/id6755862955) and [Google Play](https://play.google.com/store/apps/details?id=net.royex.boulevard).
-- Took over an unstable app, rebuilt its architecture and stabilised it.
+- Took over a live app from a previous agency and have worked on most parts of it since.
 - About 13 verticals in one app (grocery, restaurants, retail, beauty, medical, hotel & flight booking, motors, real estate, insurance, laundry and more), with a shared cart, memberships and MyFatoorah payments.
-- 1,500+ Dart files, about 4,900 tests and 70+ custom CI guard scripts (secret leaks, dependency direction, startup budget, untranslated strings). I ship the releases to both stores through Codemagic and Fastlane: 20+ store builds and 11 versions in 2026.
+- 1,500+ Dart files, thousands of automated tests and 70+ custom CI guard scripts (secret leaks, dependency direction, startup budget, untranslated strings). I ship the releases to both stores through Codemagic and Fastlane: 20+ store builds and 11 versions in 2026.
 - The cart mutation queue survives the app being killed. Security includes certificate pinning and Firebase App Check. JSON is parsed off the main thread, and p95 startup and frame times are tracked against budgets.
 
 `Flutter` `GetX` `Bloc` `Firebase` `MyFatoorah` `Google Maps` `UAE Pass` `Mixpanel` `Codemagic` `Fastlane`
 
 <img src="assets/boulevard-showcase.png" alt="Boulevard: screens from the public store listing, with App Store and Google Play QR codes" width="100%">
 
-### 🏠 Z3 UAE Property · Flutter · 2026 · sole Flutter developer
+### 🏠 Z3 UAE Property · Flutter · Aug 2026 – present · sole mobile developer
 An Arabic-first property marketplace for the UAE, live on the [App Store](https://apps.apple.com/app/id6839225402) and [Google Play](https://play.google.com/store/apps/details?id=ae.z3.aqar): map search, listings, off-plan reservations, short stays, a price index, agency subscriptions and an AI assistant.
 - Clean Architecture, with the layering rules enforced as architecture tests in CI.
 - About 1,800 tests, including golden, RTL and accessibility tests, behind a 70% coverage gate. The Widgetbook design system has 15 catalogs.
@@ -69,7 +69,7 @@ A management system for a multi-branch tutoring centre (Arabic, RTL, mobile-firs
 
 - **Charity Operations Platform (UK)** · Laravel 10 + Livewire 3 · 2025 – 2026 · private — a bilingual AR/EN platform: case management, events with QR check-in, a school (attendance, assessments, certificates), volunteers and a public form builder. 130 models, 180+ controllers, 258 migrations in CQRS-style modules (actions, DTOs, repositories, services). RBAC, step-up MFA (TOTP/SMS), break-glass access, CSP, rate limiting, file encryption. 320+ PHPUnit test files; critical-path CI gates plus a nightly full suite. `MySQL` `Redis` `Tailwind` `Spatie Permission`
 - **Argon Lock** · Flutter + TypeScript · pre-release · private — a zero-knowledge password manager with a Chrome/Edge extension; I designed the architecture and the security model. Argon2id + XChaCha20-Poly1305 on device, X25519 device linking, end-to-end encrypted Supabase sync with forced RLS, passkeys, TOTP, Android autofill, HIBP breach checks (k-anonymity), duress/decoy vaults. About 950 tests, with shared crypto test vectors and tamper/timing tests. `Drift` `cryptography` `Manifest V3` `Playwright`
-- **Benaa** · Flutter + PHP/MySQL · private — an offline-first field app for a relief organisation, with Drift two-way delta sync (tombstones for deletes); I built the app and the API (hashed bearer tokens, login lockout). PBKDF2 offline sign-in, Arabic name search, PDF/Excel reports. 480+ tests; CI builds Android and iOS and ships to Firebase App Distribution. `Riverpod` `GoRouter`
+- **Benaa** · Flutter + PHP/MySQL · private — an offline-first app designed for the field teams of a relief organisation, with Drift two-way delta sync (tombstones for deletes); I built the app and the API (hashed bearer tokens, login lockout). PBKDF2 offline sign-in, Arabic name search, PDF/Excel reports. 480+ tests; CI builds Android and iOS and ships to Firebase App Distribution. `Riverpod` `GoRouter`
 - **[Argon Lock share page](https://github.com/OsamaHamad123/argon-lock-send)** · JavaScript — the public page that opens Argon Lock share links: the key stays in the URL fragment and the browser decrypts with WebCrypto (AES-256-GCM). No build step, no third-party code, strict CSP. [Live page](https://osamahamad123.github.io/argon-lock-send/).
 - **[persisted_sync_queue](https://pub.dev/packages/persisted_sync_queue)** · Dart package on pub.dev [![pub package](https://img.shields.io/pub/v/persisted_sync_queue.svg)](https://pub.dev/packages/persisted_sync_queue) — a backend-agnostic, persisted operation queue for offline-first Flutter apps: writes replay in order when the backend is reachable, with retry and backoff, idempotency keys, coalescing and dead letters, stored in Hive CE so nothing is lost when the app is killed offline. 55 tests, 99% coverage. [Source](https://github.com/OsamaHamad123/persisted_sync_queue).
 - **[Flutter store release pipeline](https://github.com/OsamaHamad123/flutter-store-release-pipeline)** · Codemagic + Fastlane — a public template for releasing a Flutter app to the App Store and Google Play: build numbers read from the stores, signing through env groups, release notes and CI checks, with a step-by-step guide.
